@@ -1,0 +1,51 @@
+name: NianNian
+options:
+  bundleIdPrefix: com.zachchen.hw
+  deploymentTarget:
+    iOS: "26.0"
+  developmentLanguage: zh-Hant
+packages:
+  ConfettiSwiftUI:
+    url: https://github.com/simibac/ConfettiSwiftUI
+    from: 2.0.0
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_CFBundleDisplayName: NianNian
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGNING_ALLOWED: NO
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targets:
+  NianNian:
+    type: application
+    platform: iOS
+    sources: [Sources, Resources]
+    dependencies:
+      - package: ConfettiSwiftUI
+
+
+  NianNianUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [NianNianUITests]
+    dependencies:
+      - target: NianNian
+    settings:
+      base:
+        SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
+schemes:
+  NianNian:
+    build:
+      targets:
+        NianNian: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - NianNianUITests

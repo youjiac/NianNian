@@ -1,0 +1,19 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcresult
+
+# Swift Package Manager
+.build/
+
+# 錄製的原始影片（demo.gif 才進 repo）
+*.mov
+
+# 其他
+.DS_Store
+*.swp
+
+# iCloud 同步衝突產生的重複專案
+* [0-9].xcodeproj/

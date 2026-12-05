@@ -1,0 +1,496 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19C5A299C1E7A7F8C637D2E6 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB265882A42FC13A5DD816FD /* Models.swift */; };
+		1D249A35D8019A66496B478E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E68141A9358A67E401D83986 /* Assets.xcassets */; };
+		6FE7E1F31D52F3AC2586985C /* PersonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5C5E67B074EE79460F99D6 /* PersonDetailView.swift */; };
+		709D99AFC636451AB2CDD99F /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 036F956BB8FB8C624AC689F5 /* Localizable.xcstrings */; };
+		9DAA44D3B00287FB2B0472CE /* PeopleViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECAF50FD720D9A4F87EDDE21 /* PeopleViews.swift */; };
+		B302F0225DB12E5A42DBD2D0 /* DemoSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0465DAB2AAD03B9AB70B36E7 /* DemoSeed.swift */; };
+		BB0EB8455FE6D2E88D02EE10 /* NianNianApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D939A3CD422F44A529CE9D12 /* NianNianApp.swift */; };
+		C126F15B36A4FF4D9319654F /* Tips.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA96F8695684AED8A52F93D /* Tips.swift */; };
+		C72FD6CB73AE4FAC4070E6E6 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 134CCE149690DF153526A953 /* AuthView.swift */; };
+		D0B12EF70E8F92DE28F14902 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D22C51C9D0C09A89269305 /* StatsView.swift */; };
+		D83C2B5639D1C8FC19C55AA0 /* AIHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C8CE527795A6BBE2D54A9F7 /* AIHelper.swift */; };
+		DF84D4DC8BEAF9CF78908538 /* NianNianUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D98C2DB84B5807163441EF2 /* NianNianUITests.swift */; };
+		E06C601B15E7FF96E200D962 /* ConfettiSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 3BB07E1D6A867F3177A9F15B /* ConfettiSwiftUI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7BD24BE179851EFAD6C7291D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5E4D7089590C8A2263423C28 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F3E9DFC7A972C7C3297EDD7B;
+			remoteInfo = NianNian;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		036F956BB8FB8C624AC689F5 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		0465DAB2AAD03B9AB70B36E7 /* DemoSeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoSeed.swift; sourceTree = "<group>"; };
+		051F0F7B8C81F8BF9D5D8725 /* NianNian.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NianNian.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0C8CE527795A6BBE2D54A9F7 /* AIHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIHelper.swift; sourceTree = "<group>"; };
+		134CCE149690DF153526A953 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		39D22C51C9D0C09A89269305 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		3EA96F8695684AED8A52F93D /* Tips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tips.swift; sourceTree = "<group>"; };
+		5F5C5E67B074EE79460F99D6 /* PersonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonDetailView.swift; sourceTree = "<group>"; };
+		721E7550A86FCD79C12137B7 /* NianNianUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NianNianUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D98C2DB84B5807163441EF2 /* NianNianUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NianNianUITests.swift; sourceTree = "<group>"; };
+		D939A3CD422F44A529CE9D12 /* NianNianApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NianNianApp.swift; sourceTree = "<group>"; };
+		E68141A9358A67E401D83986 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EB265882A42FC13A5DD816FD /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		ECAF50FD720D9A4F87EDDE21 /* PeopleViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeopleViews.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		22C3C6E2ACC14F5A6ACFBBD2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E06C601B15E7FF96E200D962 /* ConfettiSwiftUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4F8ACE1F04137F3325B2A3F1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				051F0F7B8C81F8BF9D5D8725 /* NianNian.app */,
+				721E7550A86FCD79C12137B7 /* NianNianUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9A57E7BFF3876169E774279D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				0C8CE527795A6BBE2D54A9F7 /* AIHelper.swift */,
+				134CCE149690DF153526A953 /* AuthView.swift */,
+				0465DAB2AAD03B9AB70B36E7 /* DemoSeed.swift */,
+				036F956BB8FB8C624AC689F5 /* Localizable.xcstrings */,
+				EB265882A42FC13A5DD816FD /* Models.swift */,
+				D939A3CD422F44A529CE9D12 /* NianNianApp.swift */,
+				ECAF50FD720D9A4F87EDDE21 /* PeopleViews.swift */,
+				5F5C5E67B074EE79460F99D6 /* PersonDetailView.swift */,
+				39D22C51C9D0C09A89269305 /* StatsView.swift */,
+				3EA96F8695684AED8A52F93D /* Tips.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		BA3CF8E3B9EE8F99EB33A978 /* NianNianUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8D98C2DB84B5807163441EF2 /* NianNianUITests.swift */,
+			);
+			path = NianNianUITests;
+			sourceTree = "<group>";
+		};
+		C4F5B5D6E4F1413EB692B3B5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E68141A9358A67E401D83986 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FE68F388F500188F7D87BACC = {
+			isa = PBXGroup;
+			children = (
+				BA3CF8E3B9EE8F99EB33A978 /* NianNianUITests */,
+				C4F5B5D6E4F1413EB692B3B5 /* Resources */,
+				9A57E7BFF3876169E774279D /* Sources */,
+				4F8ACE1F04137F3325B2A3F1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6DC2FF666F2F2517BC2DB8EF /* NianNianUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 762A97C55590E00AA7ECDED3 /* Build configuration list for PBXNativeTarget "NianNianUITests" */;
+			buildPhases = (
+				ED42FB0F869182A2500E65FF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				992523C33E5FA74DD66B414C /* PBXTargetDependency */,
+			);
+			name = NianNianUITests;
+			packageProductDependencies = (
+			);
+			productName = NianNianUITests;
+			productReference = 721E7550A86FCD79C12137B7 /* NianNianUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		F3E9DFC7A972C7C3297EDD7B /* NianNian */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 976785832EAA446ABD59D9E5 /* Build configuration list for PBXNativeTarget "NianNian" */;
+			buildPhases = (
+				730698C0B007B2DAB81B3AA0 /* Sources */,
+				00614E590296F991FE21DFD9 /* Resources */,
+				22C3C6E2ACC14F5A6ACFBBD2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NianNian;
+			packageProductDependencies = (
+				3BB07E1D6A867F3177A9F15B /* ConfettiSwiftUI */,
+			);
+			productName = NianNian;
+			productReference = 051F0F7B8C81F8BF9D5D8725 /* NianNian.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5E4D7089590C8A2263423C28 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6DC2FF666F2F2517BC2DB8EF = {
+						TestTargetID = F3E9DFC7A972C7C3297EDD7B;
+					};
+				};
+			};
+			buildConfigurationList = 88BE9B131D8F1E710C573F27 /* Build configuration list for PBXProject "NianNian" */;
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hant",
+			);
+			mainGroup = FE68F388F500188F7D87BACC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C6544BFD155681658AD91DAC /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4F8ACE1F04137F3325B2A3F1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F3E9DFC7A972C7C3297EDD7B /* NianNian */,
+				6DC2FF666F2F2517BC2DB8EF /* NianNianUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00614E590296F991FE21DFD9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D249A35D8019A66496B478E /* Assets.xcassets in Resources */,
+				709D99AFC636451AB2CDD99F /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		730698C0B007B2DAB81B3AA0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D83C2B5639D1C8FC19C55AA0 /* AIHelper.swift in Sources */,
+				C72FD6CB73AE4FAC4070E6E6 /* AuthView.swift in Sources */,
+				B302F0225DB12E5A42DBD2D0 /* DemoSeed.swift in Sources */,
+				19C5A299C1E7A7F8C637D2E6 /* Models.swift in Sources */,
+				BB0EB8455FE6D2E88D02EE10 /* NianNianApp.swift in Sources */,
+				9DAA44D3B00287FB2B0472CE /* PeopleViews.swift in Sources */,
+				6FE7E1F31D52F3AC2586985C /* PersonDetailView.swift in Sources */,
+				D0B12EF70E8F92DE28F14902 /* StatsView.swift in Sources */,
+				C126F15B36A4FF4D9319654F /* Tips.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED42FB0F869182A2500E65FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF84D4DC8BEAF9CF78908538 /* NianNianUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		992523C33E5FA74DD66B414C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F3E9DFC7A972C7C3297EDD7B /* NianNian */;
+			targetProxy = 7BD24BE179851EFAD6C7291D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1539E585CACEA930975FD108 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zachchen.hw.NianNian;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6C7D3B30EA09CFA8BA9341CF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zachchen.hw.NianNianUITests;
+				SDKROOT = iphoneos;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NianNian;
+			};
+			name = Release;
+		};
+		77A01497C68D83B6A81A4B2C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NianNian;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		77F6941B9CD5F1C34FE939B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zachchen.hw.NianNian;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		96376E50183666130C180840 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NianNian;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		E4BFB7B099D1D67171C06F08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zachchen.hw.NianNianUITests;
+				SDKROOT = iphoneos;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NianNian;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		762A97C55590E00AA7ECDED3 /* Build configuration list for PBXNativeTarget "NianNianUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4BFB7B099D1D67171C06F08 /* Debug */,
+				6C7D3B30EA09CFA8BA9341CF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		88BE9B131D8F1E710C573F27 /* Build configuration list for PBXProject "NianNian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				77A01497C68D83B6A81A4B2C /* Debug */,
+				96376E50183666130C180840 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		976785832EAA446ABD59D9E5 /* Build configuration list for PBXNativeTarget "NianNian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				77F6941B9CD5F1C34FE939B5 /* Debug */,
+				1539E585CACEA930975FD108 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C6544BFD155681658AD91DAC /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/simibac/ConfettiSwiftUI";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3BB07E1D6A867F3177A9F15B /* ConfettiSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C6544BFD155681658AD91DAC /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */;
+			productName = ConfettiSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5E4D7089590C8A2263423C28 /* Project object */;
+}
